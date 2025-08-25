@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|c:\\users\\benja\\downloads\\actividad_1_7_net (1)\\actividad_1_7_net\\actividad_1_7_net\\actividad_1_7_net\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_net\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{E34C5050-6023-4072-8CAC-40E2B4C09420}|actividad_1_7_NET\\actividad_1_7_NET.csproj|solutionrelative:actividad_1_7_net\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form4.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form4.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form4.cs",
+              "RelativeToolTip": "actividad_1_7_NET\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:44:47.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form2.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form2.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form2.cs",
+              "RelativeToolTip": "actividad_1_7_NET\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:35:02.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form3.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form3.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form3.cs",
+              "RelativeToolTip": "actividad_1_7_NET\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:21:11.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form1.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form1.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form1.cs",
+              "RelativeToolTip": "actividad_1_7_NET\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T04:22:06.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form5.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form5.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form5.cs",
+              "RelativeToolTip": "actividad_1_7_NET\\Form5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T05:17:07.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Model1.edmx",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Model1.edmx",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "actividad_1_7_NET\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-05-11T03:51:04.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form5.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form5.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form5.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form5.cs [Dise\u00F1o]",
+              "RelativeToolTip": "actividad_1_7_NET\\Form5.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T05:13:19.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form4.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form4.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form4.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form4.cs [Dise\u00F1o]",
+              "RelativeToolTip": "actividad_1_7_NET\\Form4.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T19:37:01.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form3.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form3.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "actividad_1_7_NET\\Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T19:30:06.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form2.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form2.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "actividad_1_7_NET\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T19:20:23.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form1.cs",
+              "RelativeDocumentMoniker": "actividad_1_7_NET\\Form1.cs",
+              "ToolTip": "C:\\Users\\benja\\Downloads\\actividad_1_7_NET (1)\\actividad_1_7_NET\\actividad_1_7_NET\\actividad_1_7_NET\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "actividad_1_7_NET\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T19:13:52.348Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
